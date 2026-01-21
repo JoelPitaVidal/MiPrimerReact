@@ -1,0 +1,27 @@
+/* Contenedor principal */
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 670px;
+}
+
+/* Layout del juego */
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Contadores */
+.players {
+  display: flex;
+  gap: 2rem;
+}
+
+/* Mensaje ganador */
+.winner {
+  margin-top: 2rem;
+  font-size: 2rem;
+}
